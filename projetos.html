@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projetos - Portfólio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="projetos.html" class="active">Projetos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="projects-intro">
+      <div class="intro-container">
+        <h2>Sobre meus projetos</h2>
+        <p>
+          Aqui estão alguns dos trabalhos que desenvolvi. 
+          Cada projeto representa desafios, aprendizados e o desejo de criar soluções 
+          que unem <strong>design</strong> e <strong>funcionalidade</strong>, 
+          sempre com foco em experiência do usuário e desempenho.
+        </p>
+      </div>
+    </section>
+
+    <section class="projects">
+      <h1 class="projects-title">💻 Meus Projetos</h1>
+
+      <div class="project-grid">
+        <div class="project-item" data-project="1">
+          <div class="project-card">
+            <img src="img/projeto1.png" alt="Projeto 1">
+            <div class="project-info">
+              <h2>Meu primeiro projeto</h2>
+              <p>Site responsivo em HTML, CSS e JS</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-item" data-project="2">
+          <div class="project-card">
+            <img src="img/projeto2.png" alt="Projeto 2">
+            <div class="project-info">
+              <h2>Meu segundo projeto</h2>
+              <p>Site mais organizado e com desenvolvimento aprimorado</p>
+            </div>
+          </div>
+        </div>
+        <div class="back-to-home-top">
+            <a href="index.html" class="btn-home">⬅ Início</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="project-modal" class="modal">
+    <div class="modal-content">
+      <span id="close-modal">&times;</span>
+      <div id="project-details"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
